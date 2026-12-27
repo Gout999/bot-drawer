@@ -12,8 +12,10 @@ English skills for everyday work. Check a price file, plan a family photo sessio
 | Match a folder to a catalog | [SKU Image Matcher](skills/sku-image-matcher/SKILL.md) | When both XL and XL_1 are codes, XL_1.jpg can mean two things. Hold it for review. |
 | Replan before an exam | [Exam Slot Planner](skills/exam-slot-planner/SKILL.md) | Four blocks due by Tuesday cannot fit into three Monday–Tuesday slots, even if Wednesday is empty. |
 | Reply to a new request | [Scope Reply Desk](skills/scope-reply-desk/SKILL.md) | Keep a correction separate from extra work. Only quote a rate the client supplied or you have confirmed. |
+| Check an SRT translation | [Bilingual Cue Check](skills/bilingual-cue-check/SKILL.md) | Two files with three cues can still disagree. Compare IDs, repeated rows and timing at both ends. |
+| Reconcile applications | [Application Evidence Log](skills/application-evidence-log/SKILL.md) | Preserve job IDs like 7 and 007. A portal click and an employer receipt are different events. |
 
-## 24 skills in 6 packs
+## 36 skills in 9 packs
 
 Open a pack name for examples and expected results. ZIPs contain a manifest, an icon and readable instructions for four related tasks.
 
@@ -25,6 +27,9 @@ Open a pack name for examples and expected results. ZIPs contain a manifest, an 
 | [Guest List Desk](examples/guest-list-desk.md) | Plan people, rooms and shifts | [ZIP](packs/guest-list-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/guest-list-desk) |
 | [Speaker Cue Desk](examples/speaker-cue-desk.md) | Time talks and podcast edits | [ZIP](packs/speaker-cue-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/speaker-cue-desk) |
 | [Exam Practice Desk](examples/exam-practice-desk.md) | Review mistakes and rehearse | [ZIP](packs/exam-practice-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/exam-practice-desk) |
+| [Team Operations Desk](examples/team-operations-desk.md) | Trace actions and blockers | [ZIP](packs/team-operations-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/team-operations-desk) |
+| [Interview Practice Desk](examples/interview-practice-desk.md) | Prepare credible examples | [ZIP](packs/interview-practice-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/interview-practice-desk) |
+| [Subtitle Review Desk](examples/subtitle-review-desk.md) | Check captions and timing | [ZIP](packs/subtitle-review-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/subtitle-review-desk) |
 
 ## Use in ChatGPT
 
@@ -46,12 +51,17 @@ For one example, pick the price comparison skill.
 
 Review the package and any client prompts before proceeding. The CLI is a separate project with its own policies.
 
+## Source terms
+
+GOUT99 permits use of these free files for your own personal or business tasks, including editing the instructions for your own workflow. The published examples are fictional and the skills are supplied as is. This collection does not include the separate paid training materials.
+
 ## Data and use
 
 - Each skill is text only. There are no scripts, remote tools, background tasks or store credentials inside the skills.
 - Use sample codes in place of personal information, client records or confidential data. Anything you send to a chat service goes to that service.
 - The companion browser tools have narrower, deterministic rules. They can check examples independently. A chat assistant can make mistakes, so review the result before acting.
 - You can use and adapt these instructions for your own work. For custom input formats or review rules, see the [optional setup inquiry](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/custom). All downloads here are free.
+- For a three-row shop example and practice kit information, [preview a supplier price audit](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/price-kit).
 
 [File checksums](SHA256SUMS) · [Privacy](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy) · [Terms](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms)
 

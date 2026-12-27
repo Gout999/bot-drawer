@@ -15,7 +15,7 @@ English skills for everyday work. Check a price file, plan a family photo sessio
 | Check an SRT translation | [Bilingual Cue Check](skills/bilingual-cue-check/SKILL.md) | Two files with three cues can still disagree. Compare IDs, repeated rows and timing at both ends. |
 | Reconcile applications | [Application Evidence Log](skills/application-evidence-log/SKILL.md) | Preserve job IDs like 7 and 007. A portal click and an employer receipt are different events. |
 
-## 36 skills in 9 packs
+## 44 skills in 11 packs
 
 Open a pack name for examples and expected results. ZIPs contain a manifest, an icon and readable instructions for four related tasks.
 
@@ -30,6 +30,8 @@ Open a pack name for examples and expected results. ZIPs contain a manifest, an 
 | [Team Operations Desk](examples/team-operations-desk.md) | Trace actions and blockers | [ZIP](packs/team-operations-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/team-operations-desk) |
 | [Interview Practice Desk](examples/interview-practice-desk.md) | Prepare credible examples | [ZIP](packs/interview-practice-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/interview-practice-desk) |
 | [Subtitle Review Desk](examples/subtitle-review-desk.md) | Check captions and timing | [ZIP](packs/subtitle-review-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/subtitle-review-desk) |
+| [Rental Turnover Desk](examples/rental-turnover-desk.md) | Plan a short-stay changeover | [ZIP](packs/rental-turnover-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/rental-turnover-desk) |
+| [Order Dispatch Desk](examples/order-dispatch-desk.md) | Check a shipment before pickup | [ZIP](packs/order-dispatch-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/order-dispatch-desk) |
 
 ## Use in ChatGPT
 

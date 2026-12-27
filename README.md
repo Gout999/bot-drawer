@@ -15,7 +15,7 @@ English skills for everyday work. Check a price file, plan a family photo sessio
 | Check an SRT translation | [Bilingual Cue Check](skills/bilingual-cue-check/SKILL.md) | Two files with three cues can still disagree. Compare IDs, repeated rows and timing at both ends. |
 | Reconcile applications | [Application Evidence Log](skills/application-evidence-log/SKILL.md) | Preserve job IDs like 7 and 007. A portal click and an employer receipt are different events. |
 
-## 60 skills in 15 packs
+## 76 skills in 19 packs
 
 Open a pack name for examples and expected results. ZIPs contain a manifest, an icon and readable instructions for four related tasks.
 
@@ -36,6 +36,10 @@ Open a pack name for examples and expected results. ZIPs contain a manifest, an 
 | [Photo Delivery Desk](examples/photo-delivery-desk.md) | Match selects to final files | [ZIP](packs/photo-delivery-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/photo-delivery-desk) |
 | [Craft Fair Desk](examples/craft-fair-desk.md) | Plan and count market stock | [ZIP](packs/craft-fair-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/craft-fair-desk) |
 | [Classroom Activity Desk](examples/classroom-activity-desk.md) | Check practice materials | [ZIP](packs/classroom-activity-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/classroom-activity-desk) |
+| [Print Batch Desk](examples/print-batch-desk.md) | Cost and plan 3D print jobs | [ZIP](packs/print-batch-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/print-batch-desk) |
+| [Creator Campaign Desk](examples/creator-campaign-desk.md) | Check briefs, links and posts | [ZIP](packs/creator-campaign-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/creator-campaign-desk) |
+| [Support Queue Desk](examples/support-queue-desk.md) | Check support logs and replies | [ZIP](packs/support-queue-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/support-queue-desk) |
+| [Club Tournament Desk](examples/club-tournament-desk.md) | Plan fixtures and audit scores | [ZIP](packs/club-tournament-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/club-tournament-desk) |
 
 ## Use in ChatGPT
 

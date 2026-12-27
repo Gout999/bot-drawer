@@ -1,0 +1,58 @@
+# Bot Drawer
+
+English skills for everyday work. Check a price file, plan a family photo session or draft a clear reply when a client asks for more. Each skill has a worked test case, a way to check the answer and a small companion tool that runs in a browser.
+
+[Try the free browser tools](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/) · [ChatGPT installation guide](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs) · [Support](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/support)
+
+## Start with one task
+
+| If you need to… | Try this skill | A useful check |
+| --- | --- | --- |
+| Compare supplier bids | [Pack Quote Compare](skills/pack-quote-compare/SKILL.md) | A pack of 25 for $20 looks cheaper. For 110 items and $9 freight, it costs $109. Three delivered packs of 40 at $35 cost $105. |
+| Match a folder to a catalog | [SKU Image Matcher](skills/sku-image-matcher/SKILL.md) | When both XL and XL_1 are codes, XL_1.jpg can mean two things. Hold it for review. |
+| Replan before an exam | [Exam Slot Planner](skills/exam-slot-planner/SKILL.md) | Four blocks due by Tuesday cannot fit into three Monday–Tuesday slots, even if Wednesday is empty. |
+| Reply to a new request | [Scope Reply Desk](skills/scope-reply-desk/SKILL.md) | Keep a correction separate from extra work. Only quote a rate the client supplied or you have confirmed. |
+
+## 24 skills in 6 packs
+
+Open a pack name for examples and expected results. ZIPs contain a manifest, an icon and readable instructions for four related tasks.
+
+| Pack and examples | Task | ChatGPT | Browser |
+| --- | --- | --- | --- |
+| [Catalog Import Desk](examples/catalog-import-desk.md) | Catch product import mistakes | [ZIP](packs/catalog-import-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/catalog-import-desk) |
+| [Maker Order Desk](examples/maker-order-desk.md) | Check orders, stock and quotes | [ZIP](packs/maker-order-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/maker-order-desk) |
+| [Client Revision Desk](examples/client-revision-desk.md) | Manage creative handoffs | [ZIP](packs/client-revision-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/client-revision-desk) |
+| [Guest List Desk](examples/guest-list-desk.md) | Plan people, rooms and shifts | [ZIP](packs/guest-list-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/guest-list-desk) |
+| [Speaker Cue Desk](examples/speaker-cue-desk.md) | Time talks and podcast edits | [ZIP](packs/speaker-cue-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/speaker-cue-desk) |
+| [Exam Practice Desk](examples/exam-practice-desk.md) | Review mistakes and rehearse | [ZIP](packs/exam-practice-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/exam-practice-desk) |
+
+## Use in ChatGPT
+
+1. Download one ZIP above. Leave it zipped.
+2. On ChatGPT web, open Plugins and select **Add ZIP file** if available. Review the contents and install the pack.
+3. Select the plugin in a new chat. Try one of the examples before using your own data.
+
+Availability depends on your account and workspace. See [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). These are independently distributed skills. Inclusion here does not mean a directory has reviewed or endorsed them.
+
+## Use one skill elsewhere
+
+Open the relevant folder under [skills](skills) and read its SKILL.md file. You can use an Agent Skills compatible client or paste the instructions into a chat. If your environment uses the [skills CLI](https://www.skills.sh/docs), list the available skills first.
+
+    npx skills add Gout999/bot-drawer --list
+
+For one example, pick the price comparison skill.
+
+    npx skills add Gout999/bot-drawer --skill pack-quote-compare
+
+Review the package and any client prompts before proceeding. The CLI is a separate project with its own policies.
+
+## Data and use
+
+- Each skill is text only. There are no scripts, remote tools, background tasks or store credentials inside the skills.
+- Use sample codes in place of personal information, client records or confidential data. Anything you send to a chat service goes to that service.
+- The companion browser tools have narrower, deterministic rules. They can check examples independently. A chat assistant can make mistakes, so review the result before acting.
+- You can use and adapt these instructions for your own work. For custom input formats or review rules, see the [optional setup inquiry](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/custom). All downloads here are free.
+
+[File checksums](SHA256SUMS) · [Privacy](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy) · [Terms](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms)
+
+Created with AI assistance. No affiliation with OpenAI, Poe or the third-party products mentioned in examples.

@@ -2,7 +2,7 @@
 
 English skills for everyday work. Check a price file, plan a family photo session or draft a clear reply when a client asks for more. Each skill has a worked test case, a way to check the answer and a small companion tool that runs in a browser.
 
-[Try the free browser tools](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/) · [ChatGPT installation guide](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs) · [Support](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/support)
+[Try the free browser tools](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/) · [Install on ChatGPT](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/install) · [Codex & Claude Code marketplace](https://github.com/Gout999/bot-drawer-plugins) · [Support](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/support)
 
 ## Start with one task
 
@@ -15,7 +15,7 @@ English skills for everyday work. Check a price file, plan a family photo sessio
 | Check an SRT translation | [Bilingual Cue Check](skills/bilingual-cue-check/SKILL.md) | Two files with three cues can still disagree. Compare IDs, repeated rows and timing at both ends. |
 | Reconcile applications | [Application Evidence Log](skills/application-evidence-log/SKILL.md) | Preserve job IDs like 7 and 007. A portal click and an employer receipt are different events. |
 
-## 44 skills in 11 packs
+## 60 skills in 15 packs
 
 Open a pack name for examples and expected results. ZIPs contain a manifest, an icon and readable instructions for four related tasks.
 
@@ -29,9 +29,13 @@ Open a pack name for examples and expected results. ZIPs contain a manifest, an 
 | [Exam Practice Desk](examples/exam-practice-desk.md) | Review mistakes and rehearse | [ZIP](packs/exam-practice-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/exam-practice-desk) |
 | [Team Operations Desk](examples/team-operations-desk.md) | Trace actions and blockers | [ZIP](packs/team-operations-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/team-operations-desk) |
 | [Interview Practice Desk](examples/interview-practice-desk.md) | Prepare credible examples | [ZIP](packs/interview-practice-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/interview-practice-desk) |
+| [Story Continuity Desk](examples/story-continuity-desk.md) | Find fiction continuity slips | [ZIP](packs/story-continuity-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/story-continuity-desk) |
 | [Subtitle Review Desk](examples/subtitle-review-desk.md) | Check captions and timing | [ZIP](packs/subtitle-review-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/subtitle-review-desk) |
 | [Rental Turnover Desk](examples/rental-turnover-desk.md) | Plan a short-stay changeover | [ZIP](packs/rental-turnover-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/rental-turnover-desk) |
 | [Order Dispatch Desk](examples/order-dispatch-desk.md) | Check a shipment before pickup | [ZIP](packs/order-dispatch-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/order-dispatch-desk) |
+| [Photo Delivery Desk](examples/photo-delivery-desk.md) | Match selects to final files | [ZIP](packs/photo-delivery-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/photo-delivery-desk) |
+| [Craft Fair Desk](examples/craft-fair-desk.md) | Plan and count market stock | [ZIP](packs/craft-fair-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/craft-fair-desk) |
+| [Classroom Activity Desk](examples/classroom-activity-desk.md) | Check practice materials | [ZIP](packs/classroom-activity-desk.zip?raw=1) | [Try online](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/classroom-activity-desk) |
 
 ## Use in ChatGPT
 
